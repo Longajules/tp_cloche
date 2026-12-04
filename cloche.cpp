@@ -9,8 +9,18 @@ cloche::cloche(QWidget *parent)
 
 void cloche::onConnectButtonClicked()
 {
-    QString ip = ui.ipEditLine->text();
-    QString port = ui.portEditLine->text();
+    QString ip = ui.ipEditLine->text(); //recupere l'ip 
+    QString port = ui.portEditLine->text(); //recupere le port
+
+    //conversion du port de string en int 
+
+    bool ok;
+    int portAsInt = port.toInt(&ok);
+    if(ok)
+    {
+        //tentative de connexion au serveur :
+        socket->connectToHost(ip, portAsInt);
+    }
 }
 
 void cloche::onDisplayMessageButtonClicked()

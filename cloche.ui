@@ -141,8 +141,25 @@
     </hint>
    </hints>
   </connection>
+  <connection>
+   <sender>connexionButton</sender>
+   <signal>clicked()</signal>
+   <receiver>clocheClass</receiver>
+   <slot>onConnectButtonClicked()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>149</x>
+     <y>149</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>266</x>
+     <y>198</y>
+    </hint>
+   </hints>
+  </connection>
  </connections>
  <slots>
   <slot>onDisplayMessageButtonClicked()</slot>
+  <slot>onConnectButtonClicked()</slot>
  </slots>
 </ui>
