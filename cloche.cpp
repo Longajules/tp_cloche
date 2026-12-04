@@ -5,7 +5,15 @@ cloche::cloche(QWidget *parent)
 {
     ui.setupUi(this);
     socket = new QTcpSocket(this);
+    QObject::connect(socket, SIGNAL(connected()), this, SLOT(onSocketConnected()));
+    QObject::disconnect(socket, SIGNAL(disconnected()), this, SLOT(onSocketDisconnected()));
 }
+
+void cloche::onSocketConnected()
+{
+
+}
+
 
 void cloche::onConnectButtonClicked()
 {

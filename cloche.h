@@ -19,6 +19,8 @@ private:
 public slots:
     void onDisplayMessageButtonClicked();
     void onConnectButtonClicked();
+    void onSocketConnected();
+    void onSocketDisconnected()
 
 };
 
